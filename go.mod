@@ -4,11 +4,11 @@ go 1.26.2
 
 require (
 	github.com/goccy/go-yaml v1.19.2
-	github.com/lesomnus/mkot v0.0.0-20261206202930-9b30897e7a7a
-	github.com/lesomnus/mkot/otlp v0.0.0-20261206202930-9b30897e7a7a
-	github.com/lesomnus/mkot/pretty v0.0.0-20261206202930-9b30897e7a7a
-	github.com/lesomnus/mkot/prometheus v0.0.0-20261206202930-9b30897e7a7a
-	github.com/lesomnus/otx v0.0.0-20261206203043-a17d4e026b4a
+	github.com/lesomnus/mkot v0.0.0-20261216151957-49154bad5785
+	github.com/lesomnus/mkot/otlp v0.0.0-20261216151957-49154bad5785
+	github.com/lesomnus/mkot/pretty v0.0.0-20261216151957-49154bad5785
+	github.com/lesomnus/mkot/prometheus v0.0.0-20261216151957-49154bad5785
+	github.com/lesomnus/otx v0.0.0-20261216153014-2e0be8e6d728
 	github.com/lesomnus/xli v0.0.0-20261123042429-3e6291b33598
 	github.com/lesomnus/z v0.0.0-20260907061127-c3858eb05878
 	github.com/stretchr/testify v1.12.1
@@ -51,7 +51,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.48.0 // indirect
 	go.opentelemetry.io/otel/sdk/log v1.48.0 // indirect
 	go.opentelemetry.io/otel/sdk/metric v1.48.0 // indirect
-	go.opentelemetry.io/proto/otlp v1.11.1 // indirect
+	go.opentelemetry.io/proto/otlp v1.12.0 // indirect
 	go.opentelemetry.io/proto/slim/otlp v1.11.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4 // indirect
@@ -59,8 +59,8 @@ require (
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
-	google.golang.org/genproto/googleapis/api v0.0.0-20261202194610-22e8acf14972 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
-	google.golang.org/grpc v1.85.0 // indirect
+	google.golang.org/genproto/googleapis/api v0.0.0-20261208174415-ec42e8b014cb // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb // indirect
+	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
