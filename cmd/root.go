@@ -80,7 +80,13 @@ func NewCmdRoot() *xli.Command {
 						}
 						return nil
 					})
-					defer srv.Shutdown(context.WithoutCancel(ctx))
+					// Serve returns only once the server is shut down, so this
+					// has to be a member of the group: deferred past Wait it
+					// would never run.
+					eg.Go(func() error {
+						<-ctx.Done()
+						return srv.Shutdown(context.WithoutCancel(ctx))
+					})
 				}
 
 				if audit != nil {
