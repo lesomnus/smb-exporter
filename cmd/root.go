@@ -122,7 +122,9 @@ func NewCmdRoot() *xli.Command {
 					}
 				})
 
-				eg.Wait()
+				if err := eg.Wait(); err != nil {
+					return err
+				}
 				return next(ctx)
 			})),
 		),
