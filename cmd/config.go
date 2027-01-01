@@ -56,7 +56,9 @@ func WithConfig(h xli.HandlerFunc) xli.HandlerFunc {
 		if err := o.Start(ctx); err != nil {
 			return fmt.Errorf("start otel: %w", err)
 		}
-		defer o.Shutdown(ctx)
+		// ctx is already cancelled when the run ends on a signal, and a
+		// cancelled context would make the final flush fail.
+		defer o.Shutdown(context.WithoutCancel(ctx))
 
 		l := log.From(ctx)
 		l.Info("config loaded", slog.String("path", c.path))
